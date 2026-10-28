@@ -71,6 +71,7 @@
 		<meta property="role" refines="#author" scheme="marc:relators">win</meta>
 		<dc:contributor id="artist">Anonymous</dc:contributor>
 		<meta property="file-as" refines="#artist">Anonymous</meta>
+		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
 		<dc:contributor id="transcriber-1">David T. Jones</dc:contributor>
 		<meta property="file-as" refines="#transcriber-1">Jones, David T.</meta>
 		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
